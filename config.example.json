@@ -1,0 +1,29 @@
+{
+  "refresh_seconds": 120,
+  "python": "/usr/bin/python3",
+  "colour": true,
+  "accounts": [
+    {
+      "id": "writing",
+      "label": "Writing",
+      "provider": "claude",
+      "path": "~/.claude.json",
+      "enabled": false
+    },
+    {
+      "id": "coding",
+      "label": "Coding",
+      "provider": "chatgpt",
+      "path": "/opt/homebrew/bin/codex",
+      "profile": "~/.codex",
+      "enabled": false
+    },
+    {
+      "id": "research",
+      "label": "Research",
+      "provider": "gemini",
+      "path": "~/.local/bin/agy",
+      "enabled": false
+    }
+  ]
+}

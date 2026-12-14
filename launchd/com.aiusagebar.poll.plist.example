@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0"><dict>
+  <key>Label</key><string>com.aiusagebar.poll</string>
+  <key>WorkingDirectory</key><string>__HOME__/Applications/AIUsageBar.app/Contents/Resources</string>
+  <key>ProgramArguments</key><array>
+    <string>/usr/bin/python3</string><string>-E</string><string>-s</string><string>-B</string>
+    <string>-m</string><string>aiusage.cli</string><string>poll</string>
+  </array>
+  <key>StartInterval</key><integer>120</integer>
+  <key>ProcessType</key><string>Background</string>
+  <key>Umask</key><integer>63</integer>
+</dict></plist>
